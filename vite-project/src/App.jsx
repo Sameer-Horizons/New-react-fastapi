@@ -14,6 +14,7 @@ import Normaluser from './Components/Normaluser.jsx';
 import NUserRegitr from './Components/NUserRegitr.jsx';
 import ListofStores from './Components/ListofStores.jsx';
 import RegisterAdmin from './Components/RegisterAdmin.jsx'
+import Msg from './Components/Msg.jsx';
 function App() {
 
   return (
@@ -33,6 +34,8 @@ function App() {
           <Route path='/Normaluser' element={<Normaluser />} />
           <Route path='/NUserRegitr' element={<NUserRegitr />} />
           <Route path='/Adminregister' element={<RegisterAdmin />} />
+          <Route path='/Msg' element={<Msg/>} />
+
 
         </Routes>
       </div>

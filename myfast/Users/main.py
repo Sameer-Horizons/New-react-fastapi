@@ -9,14 +9,10 @@ from fastapi import WebSocket,WebSocketDisconnect,FastAPI
 import asyncio
 import os 
 
-
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    
     print("Application starting Creating database tables.")
-    
     models.Base.metadata.create_all(engine)
-    
     try:
         yield
     finally:
@@ -36,6 +32,7 @@ app.add_middleware(
 )
 
 app.include_router(router)
+
 app.mount("/static",StaticFiles(directory="static"),name="static")
 
 class ConnectionManager:

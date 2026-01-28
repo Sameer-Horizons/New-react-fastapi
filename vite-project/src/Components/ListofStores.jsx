@@ -1,10 +1,13 @@
-import { useEffect, useState, useMemo,useContext  } from "react";
+import { useEffect, useState, useMemo,useContext, use  } from "react";
 import axios from "axios";
+import { Form, useNavigate } from "react-router-dom";
 import myimg from '../assets/Screenshot_2025-removebg-preview.png'
 import Starrating from "./Starrating";
 import { AppContext } from "../Context/AppContext";
 
+
 export default function ListofStores() {
+    const navigate = useNavigate()
     
      const { backendurl, setIsLoggedin } = useContext(AppContext)
     const [stores, setStores] = useState([])
@@ -70,7 +73,9 @@ export default function ListofStores() {
                     onChange={handleFilterChange}
                     className="filter-input"
                 />
+                <span onClick={() => { navigate("/Msg") }}>Messages</span>
             </div>
+            
             <h2>List of stores</h2>
 
             <div className="user-item">

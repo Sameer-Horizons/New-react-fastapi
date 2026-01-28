@@ -1,0 +1,15 @@
+[33mbef2281[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m HEAD@{0}: reset: moving to origin/main
+[33mbef2281[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m, [m[1;31morigin/main[m[33m)[m HEAD@{1}: reset: moving to origin/main
+[33m3b0e6ef[m HEAD@{2}: Branch: renamed refs/heads/main to refs/heads/main
+[33m3b0e6ef[m HEAD@{4}: Branch: renamed refs/heads/main to refs/heads/main
+[33m3b0e6ef[m HEAD@{6}: Branch: renamed refs/heads/main to refs/heads/main
+[33m3b0e6ef[m HEAD@{8}: Branch: renamed refs/heads/main to refs/heads/main
+[33m3b0e6ef[m HEAD@{10}: commit: first commit
+[33m9bbf888[m HEAD@{11}: Branch: renamed refs/heads/main to refs/heads/main
+[33m9bbf888[m HEAD@{13}: reset: moving to HEAD
+[33m9bbf888[m HEAD@{14}: commit: Committing my local work before pulling updates
+[33me7d7d17[m HEAD@{15}: commit: added backend source code
+[33me4a0559[m HEAD@{16}: commit: fixed backend files
+[33m193c77b[m HEAD@{17}: commit: Force upload myfast folder
+[33mb2d1397[m HEAD@{18}: commit: Force upload FastAPI backend folder
+[33m5e42d41[m HEAD@{19}: commit (initial): Fresh start: React + FastAPI
