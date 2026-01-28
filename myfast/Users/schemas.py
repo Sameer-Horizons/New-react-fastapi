@@ -27,5 +27,6 @@ class StoreCreate(BaseModel):
     email :str
 
 class RatingCreate(BaseModel):
-    productId:str
-    rating:int
+    productId: str
+    rating: int
+    username: str

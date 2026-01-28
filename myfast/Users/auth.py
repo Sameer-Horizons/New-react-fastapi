@@ -1,9 +1,8 @@
 import jwt
 from datetime import datetime, timedelta, timezone
-from pwdlib import PasswordHash,exceptions
+from pwdlib import PasswordHash
 
 password_hash = PasswordHash.recommended()
-
 class Auth:
     SECRET_KEY = "your-very-secret-key" 
     ALGORITHM = "HS256"

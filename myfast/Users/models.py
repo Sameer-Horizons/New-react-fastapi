@@ -1,8 +1,5 @@
-from fastapi import FastAPI
 from sqlalchemy import Column ,Integer,String
 from .Db import Base
-
-from pydantic import BaseModel
 
 class Bank(Base):
     __tablename__ = "banks"  
@@ -28,8 +25,9 @@ class Addstore(Base):
 
 class AddUser(Base):
     __tablename__ = "Adduser"
-    
+
     username = Column(String,primary_key=True,index=True)
+    client_id = Column(Integer)
     email = Column(String)
     address = Column(String)
     password =Column(String)
@@ -39,3 +37,4 @@ class rating(Base):
 
     productId=Column(String,primary_key=True,index=True)
     rating=Column(Integer)
+    username=Column(String)
